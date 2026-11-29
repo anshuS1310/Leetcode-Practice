@@ -13,15 +13,15 @@ class Solution {
         int[] multi=new int[mxf+1];
         int []f=new int[budget+1];
         int sp=0;
-        for(int i=0;i<items.length;i++){
-            int ft=items[i][0],prc=items[i][1];
+        for(int i[]:items){
+            int ft=i[0],prc=i[1];
             if(multi[ft]==0){
                 for(int j=ft;j<=mxf;j+=ft){
                     multi[ft]+=fact[j];
                 }
             }
             int c=multi[ft];
-            sp=Math.min(budget,sp+prc);
+            sp=Math.min(sp+prc,budget);
             for(int j=sp;j>=prc;j--){
                 f[j]=Math.max(f[j],f[j-prc]+c);
             }
