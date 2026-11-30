@@ -1,10 +1,11 @@
 class Cashier {
     private int n,discount;
-    private Map<Integer,Integer> p=new HashMap<>();
+    private Map<Integer,Integer> p;
     private int c=0; 
     public Cashier(int n, int discount, int[] products, int[] prices) {
         this.n=n;
         this.discount=discount;
+        this.p=new HashMap<>(products.length * 2);
         for(int i=0;i<products.length;i++){
             this.p.put(products[i],prices[i]);
         }
@@ -22,9 +23,3 @@ class Cashier {
         return total;
     }
 }
-
-/**
- * Your Cashier object will be instantiated and called as such:
- * Cashier obj = new Cashier(n, discount, products, prices);
- * double param_1 = obj.getBill(product,amount);
- */
