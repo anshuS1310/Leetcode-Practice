@@ -1,45 +1,41 @@
 class Solution {
     public String smallestStringWithSwaps(String s, List<List<Integer>> pairs) {
-        int n = s.length();
-        int[] parent = new int[n];
-        for (int i = 0; i < n; i++) {
-            parent[i] = i;
+        int p[]=new int[s.length()];
+        for(int i=0;i<s.length();i++){
+            p[i]=i;
         }
-        for (List<Integer> pair : pairs) {
-            union(parent, pair.get(0), pair.get(1));
+        for(List<Integer> pr : pairs){
+            un(p,pr.get(0),pr.get(1));
         }
-
-        Map<Integer, List<Integer>> groups = new HashMap<>();
-        for (int i = 0; i < n; i++) {
-            int root = find(parent, i);
-            groups.computeIfAbsent(root, k -> new ArrayList<>()).add(i);
+        Map<Integer,List<Integer>> gp=new HashMap<>();
+        for(int i=0;i<p.length;i++){
+            int r=fd(p,i);
+            gp.computeIfAbsent(r,k->new ArrayList<>()).add(i);
         }
-        char[] res = s.toCharArray();
-        for (List<Integer> indices : groups.values()) {
-            List<Character> chars = new ArrayList<>();
-            for (int idx : indices) {
-                chars.add(res[idx]);
+        char res[]=s.toCharArray();
+        for(List<Integer> pr:gp.values()){
+            List<Character> n=new ArrayList<>();
+            for(int i:pr){
+                n.add(res[i]);
             }
-
-            Collections.sort(chars); 
-            for (int i = 0; i < indices.size(); i++) {
-                res[indices.get(i)] = chars.get(i);
+            Collections.sort(n);
+            for(int i=0;i<n.size();i++){
+                res[pr.get(i)]=n.get(i);
             }
         }
-
         return new String(res);
     }
-    private int find(int[] parent, int x) {
-        if (parent[x] != x) {
-            parent[x] = find(parent, parent[x]);
+    private int fd(int []p,int x){
+        if(p[x]!=x){
+            p[x]=fd(p,p[x]);
         }
-        return parent[x];
+        return p[x];
     }
-    private void union(int[] parent, int a, int b) {
-        int rootA = find(parent, a);
-        int rootB = find(parent, b);
-        if (rootA != rootB) {
-            parent[rootA] = rootB;
+    private void un(int []p,int a,int b){
+        int ra=fd(p,a);
+        int rb=fd(p,b);
+        if(ra!=rb){
+            p[ra]=rb;
         }
     }
 }
