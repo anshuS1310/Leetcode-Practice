@@ -35,7 +35,7 @@ class Solution {
         int ra=fd(p,a);
         int rb=fd(p,b);
         if(ra!=rb){
-            p[ra]=rb;
+            p[rb]=ra;
         }
     }
 }
