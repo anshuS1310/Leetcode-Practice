@@ -85,6 +85,7 @@ Problems on leetcode solved by me
 | [1539-kth-missing-positive-number](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1539-kth-missing-positive-number) |
 | [1552-magnetic-force-between-two-balls](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1552-magnetic-force-between-two-balls) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [1722-minimize-hamming-distance-after-swap-operations](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1882-process-tasks-using-servers](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1882-process-tasks-using-servers) |
 | [1901-find-a-peak-element-ii](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1901-find-a-peak-element-ii) |
@@ -695,6 +696,7 @@ Problems on leetcode solved by me
 | [1202-smallest-string-with-swaps](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1267-count-servers-that-communicate) |
+| [1722-minimize-hamming-distance-after-swap-operations](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Breadth-First Search
 |  |
@@ -709,6 +711,7 @@ Problems on leetcode solved by me
 | [1202-smallest-string-with-swaps](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1267-count-servers-that-communicate) |
+| [1722-minimize-hamming-distance-after-swap-operations](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Ordered Set
 |  |
