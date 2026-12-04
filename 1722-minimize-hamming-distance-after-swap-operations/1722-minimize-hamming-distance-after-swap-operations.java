@@ -21,25 +21,27 @@ class Solution {
         for(int i[]:allowedSwaps){
             un(i[0],i[1]);
         }
-        Map<Integer,List<Integer>> mp=new HashMap<>();
+        HashMap<Integer,Integer>[] mp=new HashMap [source.length];
         for(int i=0;i<parent.length;i++){
             int r=fd(i);
-            mp.computeIfAbsent(r,k->new ArrayList<>()).add(i);
+            if(mp[r]==null){
+                mp[r]=new HashMap<>();
+            }
+            mp[r].put(source[i],mp[r].getOrDefault(source[i],0)+1);
         }
         int hd=0;
-        for(List<Integer> ind:mp.values()){
-            Map<Integer,Integer> mp2=new HashMap<>();
-            for(int i:ind){
-                mp2.put(source[i],mp2.getOrDefault(source[i],0)+1);
-            }
-            for(int i:ind){
-                int t=target[i];
-                int s=mp2.getOrDefault(t,0);
-                if(s>0){
-                    mp2.put(t,s-1);
+        for(int i=0;i<source.length;i++){
+            int r=fd(i);
+            HashMap<Integer,Integer> mp2=mp[r];
+            int t=mp2.getOrDefault(target[i],0);
+            if(t==0){
+                hd++;
+            }else{
+                if(t==1){
+                    mp2.remove(target[i]);
                 }else{
-                    hd++;
-                }
+                    mp2.put(target[i],t-1);
+                }   
             }
         }
         return hd; 
