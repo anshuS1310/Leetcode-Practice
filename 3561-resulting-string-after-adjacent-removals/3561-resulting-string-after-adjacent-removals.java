@@ -1,17 +1,14 @@
 class Solution {
     public String resultingString(String s) {
-        StringBuilder ans=new StringBuilder();
-        for(int i=0;i<s.length();i++){
-            int t=ans.length()-1;
-            if(t>=0 && chk(ans.charAt(t),s.charAt(i))){
-                ans.deleteCharAt(t);
+        char a[]=new char[s.length()];
+        int t=-1;
+        for(char c:s.toCharArray()){
+            if(t>=0 && (Math.abs(c-a[t])==1 || Math.abs(c-a[t])==25)){
+                t--;
             }else{
-                ans.append(s.charAt(i));
+                a[++t]=c;
             }
         }
-        return ans.toString();
-    }
-    private boolean chk(char a,char b){
-        return Math.abs(a-b)==1 || Math.abs(a-b)==25;
+        return new String(a,0,t+1);
     }
 }
