@@ -1,19 +1,20 @@
 class Solution {
     public int maxWidthRamp(int[] nums) {
-        int [] s=new int[nums.length];
-        int t=-1;
-        for(int i=0;i<nums.length;i++){
-            if(t<0 || nums[i]<nums[s[t]]){
-                s[++t]=i;
+        int n = nums.length;
+        int[] stack = new int[n];
+        int top = -1;
+        for (int i = 0; i < n; i++) {
+            if (top == -1 || nums[i] < nums[stack[top]]) {
+                stack[++top] = i;
             }
         }
-        int res=0;
-        for(int i=nums.length-1;i>=0;i--){
-            while(t>=0 && nums[s[t]]<=nums[i]){
-                res=Math.max(res,i-s[t]);
-                t--;
+        int ans = 0;
+        for (int j = n - 1; j >= 0; j--) {
+            while (top >= 0 && nums[stack[top]] <= nums[j]) {
+                ans = Math.max(ans, j - stack[top]);
+                top--;
             }
         }
-        return res;
+        return ans;
     }
 }
