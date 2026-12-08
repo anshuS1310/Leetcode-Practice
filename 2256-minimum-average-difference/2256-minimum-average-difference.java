@@ -4,10 +4,9 @@ class Solution {
         for(int i:nums){
             sm+=i;
         }
-        long lft=0;
-        long temp=Long.MAX_VALUE;
-        int mn=0;
         int n=nums.length;
+        long lft=0,temp=Long.MAX_VALUE;
+        int ans=0;
         for(int i=0;i<n;i++){
             lft+=nums[i];
             long lvg=lft/(i+1);
@@ -15,12 +14,12 @@ class Solution {
             if(i<n-1){
                 rvg=(sm-lft)/(n-i-1);
             }
-            long diff=Math.abs(lvg-rvg);
-            if(temp>diff){
-                mn=i;
-                temp=diff;
+            long df=Math.abs(lvg-rvg);
+            if(temp>df){
+                ans=i;
+                temp=df;
             }
         }
-        return mn;
+        return ans;
     }
 }
