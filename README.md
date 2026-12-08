@@ -62,6 +62,7 @@ Problems on leetcode solved by me
 | [0540-single-element-in-a-sorted-array](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0540-single-element-in-a-sorted-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [0658-find-k-closest-elements](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0658-find-k-closest-elements) |
+| [0695-max-area-of-island](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0704-binary-search) |
 | [0766-toeplitz-matrix](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0766-toeplitz-matrix) |
 | [0867-transpose-matrix](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0867-transpose-matrix) |
@@ -418,6 +419,7 @@ Problems on leetcode solved by me
 | [0073-set-matrix-zeroes](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0073-set-matrix-zeroes) |
 | [0200-number-of-islands](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0200-number-of-islands) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0695-max-area-of-island](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0695-max-area-of-island) |
 | [0766-toeplitz-matrix](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0766-toeplitz-matrix) |
 | [0867-transpose-matrix](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0867-transpose-matrix) |
 | [1254-number-of-closed-islands](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1254-number-of-closed-islands) |
@@ -711,6 +713,7 @@ Problems on leetcode solved by me
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0695-max-area-of-island) |
 | [1202-smallest-string-with-swaps](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1267-count-servers-that-communicate) |
@@ -720,6 +723,7 @@ Problems on leetcode solved by me
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0695-max-area-of-island) |
 | [1202-smallest-string-with-swaps](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1267-count-servers-that-communicate) |
@@ -728,6 +732,7 @@ Problems on leetcode solved by me
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0695-max-area-of-island) |
 | [1202-smallest-string-with-swaps](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1267-count-servers-that-communicate) |
