@@ -1,29 +1,46 @@
 class Solution {
+
+    int rows, cols, numberOfIslands;
+
     public int numIslands(char[][] grid) {
-        int c=0;
-        for(int i=0;i<grid.length;i++){
-            for(int j=0;j<grid[0].length;j++){
-                if(grid[i][j]=='1'){
-                    c++;
-                    dfs(grid,i,j);
-                }
+        rows = grid.length;
+        cols = grid[0].length;
+
+        for (int row = 0; row < rows; row++) {
+            check(grid, row);
+        }
+
+        return numberOfIslands;
+    }
+
+    private void check(char[][] grid, int row) {
+
+        char[] finalRow = grid[row];
+        for (int col = 0; col < cols; col++) {
+            if (finalRow[col] == '1') {
+                dfs(grid, row, col);
+                numberOfIslands++;
             }
         }
-        return c;
     }
-    private void dfs(char [][] g, int i, int j){
-        g[i][j]='*';
-        if(i<g.length-1 && g[i+1][j]=='1'){
-            dfs(g,i+1,j);
+
+    private void dfs(char[][] grid, int row, int col) {
+        grid[row][col] = '*';
+
+        if ((row + 1) < rows && grid[row + 1][col] == '1') {
+            dfs(grid, row + 1, col);
         }
-        if(j<g[0].length-1 && g[i][j+1]=='1'){
-            dfs(g,i,j+1);
+
+        if ((col + 1) < cols && grid[row][col + 1] == '1') {
+            dfs(grid, row, col + 1);
         }
-        if(i>0 && g[i-1][j]=='1'){
-            dfs(g,i-1,j);
+
+        if (row > 0 && grid[row - 1][col] == '1') {
+            dfs(grid, row - 1, col);
         }
-        if(j>0 && g[i][j-1]=='1'){
-            dfs(g,i,j-1);
+
+        if (col > 0 && grid[row][col - 1] == '1') {
+            dfs(grid, row, col - 1);
         }
     }
 }
