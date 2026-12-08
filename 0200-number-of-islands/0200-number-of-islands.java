@@ -12,13 +12,18 @@ class Solution {
         return c;
     }
     private void dfs(char [][] g, int i, int j){
-        if(i<0 || j<0 || i>=g.length || j>=g[0].length || g[i][j]=='0'){
-            return;
+        g[i][j]='*';
+        if(i<g.length-1 && g[i+1][j]=='1'){
+            dfs(g,i+1,j);
         }
-        g[i][j]='0';
-        dfs(g,i+1,j);
-        dfs(g,i-1,j);
-        dfs(g,i,j-1);
-        dfs(g,i,j+1);
+        if(j<g[0].length-1 && g[i][j+1]=='1'){
+            dfs(g,i,j+1);
+        }
+        if(i>0 && g[i-1][j]=='1'){
+            dfs(g,i-1,j);
+        }
+        if(j>0 && g[i][j-1]=='1'){
+            dfs(g,i,j-1);
+        }
     }
 }
