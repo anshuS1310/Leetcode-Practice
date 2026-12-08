@@ -43,6 +43,7 @@ Problems on leetcode solved by me
 | [0179-largest-number](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0217-contains-duplicate) |
@@ -415,6 +416,7 @@ Problems on leetcode solved by me
 | [0048-rotate-image](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0073-set-matrix-zeroes) |
+| [0200-number-of-islands](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0200-number-of-islands) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0766-toeplitz-matrix](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0766-toeplitz-matrix) |
 | [0867-transpose-matrix](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0867-transpose-matrix) |
@@ -708,6 +710,7 @@ Problems on leetcode solved by me
 ## Depth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0200-number-of-islands) |
 | [1202-smallest-string-with-swaps](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1267-count-servers-that-communicate) |
@@ -716,6 +719,7 @@ Problems on leetcode solved by me
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0200-number-of-islands) |
 | [1202-smallest-string-with-swaps](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1267-count-servers-that-communicate) |
@@ -723,6 +727,7 @@ Problems on leetcode solved by me
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0200-number-of-islands) |
 | [1202-smallest-string-with-swaps](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1267-count-servers-that-communicate) |
