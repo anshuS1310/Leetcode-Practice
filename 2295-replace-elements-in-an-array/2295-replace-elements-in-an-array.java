@@ -1,23 +1,13 @@
 class Solution {
     public int[] arrayChange(int[] nums, int[][] operations) {
-        Map<Integer,Integer> m1=new HashMap<>();
-        Map<Integer,Integer> m2=new HashMap<>();
-        for(int o[]:operations){
-            int a=o[0];
-            int b=o[1];
-            if(m2.containsKey(a)){
-                int v=m2.remove(a);
-                m1.put(v,b);
-                m2.put(b,v);
-            }else{
-                m1.put(a,b);
-                m2.put(b,a);
-            }
-        }
+        int m[]=new int[1000005];
         for(int i=0;i<nums.length;i++){
-            if(m1.containsKey(nums[i])){
-                nums[i]=m1.get(nums[i]);
-            }
+            m[nums[i]]=i+1;
+        }
+        for(int i=0;i<operations.length;i++){
+            int o=m[operations[i][0]];
+            nums[o-1]=operations[i][1];
+            m[nums[o-1]]=o;
         }
         return nums;
     }
