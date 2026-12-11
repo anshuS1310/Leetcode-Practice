@@ -7,7 +7,7 @@ class Solution {
             if(s.charAt(i)==(ch)) i++;
             i=Math.max(i, j+1);
             if(s.charAt(j)==(ch)) j++;
-            if(i==m || j==m) return true;
+            if(i==m) return true;
         }
         return false;
     }
