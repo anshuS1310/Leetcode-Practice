@@ -291,6 +291,7 @@ Problems on leetcode solved by me
 | [3561-resulting-string-after-adjacent-removals](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3983-subsequence-after-one-replacement) |
 ## Trie
 |  |
 | ------- |
@@ -324,6 +325,7 @@ Problems on leetcode solved by me
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3766-minimum-operations-to-make-binary-palindrome](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3766-minimum-operations-to-make-binary-palindrome) |
 | [3884-first-matching-character-from-both-ends](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3983-subsequence-after-one-replacement) |
 ## Binary Search
 |  |
 | ------- |
