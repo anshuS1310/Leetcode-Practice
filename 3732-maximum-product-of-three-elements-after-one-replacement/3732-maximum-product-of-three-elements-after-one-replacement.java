@@ -1,27 +1,24 @@
 class Solution {
     public long maxProduct(int[] nums) {
-        if (nums.length < 3) {
-            return 0;
-        }
-
-        long mx1 = 0, mx2 = 0;
-        for (int num : nums) {
-            long absVal = Math.abs((long) num);
-            if (absVal > Math.abs(mx1)) {
-                mx2 = mx1;
-                mx1 = num;
-            } else if (absVal > Math.abs(mx2)) {
-                mx2 = num;
+        int mx1=Integer.MIN_VALUE,mx2=Integer.MIN_VALUE;
+        int mn1=Integer.MAX_VALUE,mn2=Integer.MAX_VALUE;
+        for(int i:nums){
+            if(i>mx1){
+                mx2=mx1;
+                mx1=i;
+            }else if(i>mx2){
+                mx2=i;
+            }
+            if(i<mn1){
+                mn2=mn1;
+                mn1=i;
+            }else if(i<mn2){
+                mn2=i;
             }
         }
-
-        if (mx1 == 0 || mx2 == 0) {
-            return 0;
-        }
-
-        if ((mx2 < 0) ^ (mx1 < 0)) {
-            return mx1 * mx2 * 100_000L * -1;
-        }
-        return mx1 * mx2 * 100_000L;
+        long p1=(long) mx1*mx2*100000L;
+        long p2=(long) mn1*mn2*100000L;
+        long p3=(long) mn1*mx1*-100000L;
+        return Math.max(p1,(Math.max(p2,p3)));
     }
 }
