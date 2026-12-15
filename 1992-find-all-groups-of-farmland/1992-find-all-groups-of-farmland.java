@@ -4,29 +4,33 @@ class Solution {
         for(int i=0;i<land.length;i++){
             for(int j=0;j<land[0].length;j++){
                 if(land[i][j]==1){
-                    int [] ar=new int[4];
-                    ar[0]=i;
-                    ar[1]=j;
-                    fd(land,ar,i,j);
-                    ans.add(ar);
+                    ans.add(fd(land,i,j));
                 }
             }
         }
         return ans.toArray(new int[ans.size()][]);
     }
-    private void fd(int [][] g, int ar[],int i,int j){
-        g[i][j]=2;
-        if((i+1==g.length || g[i+1][j]==0) && (j+1==g[0].length || g[i][j+1]==0)){
-            ar[2]=i;
-            ar[3]=j;
-            return;
+    private int[] fd(int [][] g,int i,int j){
+        int r=i;
+        int c=j;
+        for(int a=i;a<g.length;a++){
+            if(g[a][j]==0){
+                break;
+            }
+            r=a;
         }
-        if(i+1<g.length && g[i+1][j]==1){
-            fd(g,ar,i+1,j);
+
+        for(int b=j;b<g[0].length;b++){
+            if(g[i][b]==0){
+                break;
+            }
+            c=b;
         }
-        if(j+1<g[0].length && g[i][j+1]==1){
-            fd(g,ar,i,j+1);
+        for(int a=i;a<=r;a++){
+            for(int b=j;b<=c;b++){
+                g[a][b]=0;
+            }
         }
-        return;
+        return new int[]{i,j,r,c};
     }
 }
