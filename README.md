@@ -94,6 +94,7 @@ Problems on leetcode solved by me
 | [1901-find-a-peak-element-ii](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1901-find-a-peak-element-ii) |
 | [1920-build-array-from-permutation](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1929-concatenation-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1992-find-all-groups-of-farmland) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/anshuS1310/Leetcode-Practice/tree/master/2016-maximum-difference-between-increasing-elements) |
 | [2032-two-out-of-three](https://github.com/anshuS1310/Leetcode-Practice/tree/master/2032-two-out-of-three) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/anshuS1310/Leetcode-Practice/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
@@ -439,6 +440,7 @@ Problems on leetcode solved by me
 | [1254-number-of-closed-islands](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1267-count-servers-that-communicate) |
 | [1901-find-a-peak-element-ii](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1901-find-a-peak-element-ii) |
+| [1992-find-all-groups-of-farmland](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/anshuS1310/Leetcode-Practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3665-twisted-mirror-path-count) |
@@ -737,6 +739,7 @@ Problems on leetcode solved by me
 | [1254-number-of-closed-islands](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1267-count-servers-that-communicate) |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
+| [1992-find-all-groups-of-farmland](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1992-find-all-groups-of-farmland) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Breadth-First Search
 |  |
@@ -746,6 +749,7 @@ Problems on leetcode solved by me
 | [1202-smallest-string-with-swaps](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1992-find-all-groups-of-farmland) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Union-Find
 |  |
