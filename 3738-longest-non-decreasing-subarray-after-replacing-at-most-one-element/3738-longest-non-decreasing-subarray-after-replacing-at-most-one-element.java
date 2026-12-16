@@ -1,37 +1,40 @@
 class Solution {
-    public int longestSubarray(int[] nums)  {
+    public int longestSubarray(int[] nums) {
         int n=nums.length;
-        if (n<=2){
+        if(n<=1){
             return n;
         }
-        int []ltr=new int[n];
-        int []rtl=new int[n];
-        ltr[0]=1;
-        int mxr=0;
-        for(int i=1;i<n;i++){
-            ltr[i]=(nums[i]>=nums[i-1] ? ltr[i-1]+1 : 1 );
-            mxr=Math.max(ltr[i],mxr);
-        }
-        rtl[n-1]=1;
-        for(int i=n-2;i>=0;i--){
-            rtl[i]=(nums[i]<=nums[i+1] ? rtl[i+1]+1:1);
-        }
-        if(mxr==n){
-            return n;
-        }
-        int ans=mxr+1;
-        List<Integer> arr=new ArrayList<>();
-        for(int i=0;i<n-1;i++){
-            if(nums[i]>nums[i+1]){
-                arr.add(i);
+        int prs=-1;
+        int crs=0;
+        int mxl=1;
+        for(int cre=0;cre<n;cre++){
+            if(cre+1<n && nums[cre]<=nums[cre+1]){
+                continue;
             }
-        }
-        for(int i:arr){
-            if(i==0 || i==n-2 || nums[i-1]<=nums[i+1] || nums[i]<=nums[i+2]){
-                ans=Math.max(ans,ltr[i]+rtl[i+1]);
+            int crsz=cre-crs+1;
+            mxl=Math.max(mxl,crsz);
+            if(prs!=-1){
+                int pre=crs-1;
+                int prsz=pre-prs+1;
+                int cd;
+                if(prsz==1 || crsz==1){
+                    cd=prsz+crsz;
+                }else{
+                    int a=nums[pre-1];
+                    int b=nums[pre];
+                    int c=nums[crs+1];
+                    int d=nums[crs];
+                    if(b<=c || a<=d){
+                        cd=prsz+crsz;
+                    }else{
+                        cd=Math.max(prsz,crsz)+1;
+                    }                    
+                }
+                mxl=Math.max(cd,mxl);
             }
+            prs=crs;
+            crs=cre+1;
         }
-        return ans;
-
+        return mxl;
     }
 }
