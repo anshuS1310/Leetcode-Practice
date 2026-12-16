@@ -1,36 +1,42 @@
 class Solution {
     public int[][] findFarmland(int[][] land) {
-        List<int[]> ans=new ArrayList<>();
-        for(int i=0;i<land.length;i++){
-            for(int j=0;j<land[0].length;j++){
+        int r=land.length;
+        int c=land[0].length;
+        int m=land.length;
+        int n=land[0].length;
+        List<int[]> res=new ArrayList<>();
+        for(int i=0;i<m;i++){
+            for(int j=0;j<n;j++){
                 if(land[i][j]==1){
-                    ans.add(fd(land,i,j));
+                    res.add(dfs(land,i,j));
                 }
             }
         }
-        return ans.toArray(new int[ans.size()][]);
+        return res.toArray(new int[res.size()][]);
     }
-    private int[] fd(int [][] g,int i,int j){
-        int r=i;
-        int c=j;
-        for(int a=i;a<g.length;a++){
-            if(g[a][j]==0){
+    private int[] dfs(int [][]l,int r,int c){
+        int rm=r;
+        int cm=c;
+        int m=l.length;
+        int n=l[0].length;
+        for(int i=r;i<m;i++){
+            if(l[i][c]==0){
                 break;
             }
-            r=a;
+            rm=i;
         }
+        for(int i=c;i<n;i++){
+            if(l[r][i]==0){
+                break;
+            }
+            cm=i;
+        }
+        for(int i=r;i<=rm;i++){
+            for(int j=c;j<=cm;j++){
+                l[i][j]=0;
+            }
+        }
+        return new int[]{r,c,rm,cm};
 
-        for(int b=j;b<g[0].length;b++){
-            if(g[i][b]==0){
-                break;
-            }
-            c=b;
-        }
-        for(int a=i;a<=r;a++){
-            for(int b=j;b<=c;b++){
-                g[a][b]=0;
-            }
-        }
-        return new int[]{i,j,r,c};
     }
 }
