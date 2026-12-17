@@ -143,6 +143,7 @@ Problems on leetcode solved by me
 | [3745-maximize-expression-of-three-elements](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3745-maximize-expression-of-three-elements) |
 | [3766-minimum-operations-to-make-binary-palindrome](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3766-minimum-operations-to-make-binary-palindrome) |
 | [3843-first-element-with-unique-frequency](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3843-first-element-with-unique-frequency) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3875-construct-uniform-parity-array-i) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3903-smallest-stable-index-i](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3903-smallest-stable-index-i) |
@@ -656,6 +657,7 @@ Problems on leetcode solved by me
 | [3411-maximum-subarray-with-equal-products](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3483-unique-3-digit-even-numbers](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3483-unique-3-digit-even-numbers) |
 | [3745-maximize-expression-of-three-elements](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3745-maximize-expression-of-three-elements) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Prime Factorization
 |  |
 | ------- |
