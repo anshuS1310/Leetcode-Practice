@@ -144,6 +144,7 @@ Problems on leetcode solved by me
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3745-maximize-expression-of-three-elements](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3745-maximize-expression-of-three-elements) |
 | [3766-minimum-operations-to-make-binary-palindrome](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3766-minimum-operations-to-make-binary-palindrome) |
+| [3842-toggle-light-bulbs](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3842-toggle-light-bulbs) |
 | [3843-first-element-with-unique-frequency](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3843-first-element-with-unique-frequency) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3875-construct-uniform-parity-array-i) |
@@ -195,6 +196,7 @@ Problems on leetcode solved by me
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3842-toggle-light-bulbs) |
 | [3843-first-element-with-unique-frequency](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3843-first-element-with-unique-frequency) |
 | [3934-smallest-unique-subarray](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3934-smallest-unique-subarray) |
 ## Math
@@ -578,6 +580,7 @@ Problems on leetcode solved by me
 | [3731-find-missing-elements](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3745-maximize-expression-of-three-elements](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3745-maximize-expression-of-three-elements) |
+| [3842-toggle-light-bulbs](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3842-toggle-light-bulbs) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
@@ -603,6 +606,7 @@ Problems on leetcode solved by me
 | [3360-stone-removal-game](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3842-toggle-light-bulbs) |
 ## Monotonic Queue
 |  |
 | ------- |
