@@ -154,6 +154,7 @@ Problems on leetcode solved by me
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -698,6 +699,7 @@ Problems on leetcode solved by me
 | [2448-minimum-cost-to-make-array-equal](https://github.com/anshuS1310/Leetcode-Practice/tree/master/2448-minimum-cost-to-make-array-equal) |
 | [3364-minimum-positive-sum-subarray](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3364-minimum-positive-sum-subarray) |
 | [3903-smallest-stable-index-i](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3903-smallest-stable-index-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Brainteaser
 |  |
 | ------- |
