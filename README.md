@@ -227,6 +227,7 @@ Problems on leetcode solved by me
 | [0507-perfect-number](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0507-perfect-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0668-kth-smallest-number-in-multiplication-table) |
+| [0672-bulb-switcher-ii](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0672-bulb-switcher-ii) |
 | [0793-preimage-size-of-factorial-zeroes-function](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0793-preimage-size-of-factorial-zeroes-function) |
 | [0836-rectangle-overlap](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0877-stone-game) |
@@ -665,6 +666,7 @@ Problems on leetcode solved by me
 | [0231-power-of-two](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0231-power-of-two) |
 | [0338-counting-bits](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0342-power-of-four) |
+| [0672-bulb-switcher-ii](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0672-bulb-switcher-ii) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [2032-two-out-of-three](https://github.com/anshuS1310/Leetcode-Practice/tree/master/2032-two-out-of-three) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/anshuS1310/Leetcode-Practice/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -762,6 +764,7 @@ Problems on leetcode solved by me
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0200-number-of-islands) |
+| [0672-bulb-switcher-ii](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0695-max-area-of-island) |
 | [1202-smallest-string-with-swaps](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1254-number-of-closed-islands) |
@@ -773,6 +776,7 @@ Problems on leetcode solved by me
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0200-number-of-islands) |
+| [0672-bulb-switcher-ii](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/anshuS1310/Leetcode-Practice/tree/master/0695-max-area-of-island) |
 | [1202-smallest-string-with-swaps](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1254-number-of-closed-islands) |
