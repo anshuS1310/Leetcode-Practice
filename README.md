@@ -861,4 +861,8 @@ Problems on leetcode solved by me
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1201-ugly-number-iii) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/anshuS1310/Leetcode-Practice/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
