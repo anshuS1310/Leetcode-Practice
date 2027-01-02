@@ -1,16 +1,17 @@
 class Solution {
     public int secondHighest(String s) {
-        int l=-1;
-        int sc=-1;
-        for(int i=0;i<s.length();i++){
-            if(s.charAt(i)>='0' && s.charAt(i)<='9'){
-                int d=s.charAt(i) - '0';
-                if (d>l){
-                    sc=l;
-                    l=d;
-                }else if(d>sc && d<l){
-                    sc=d;
-                }
+        int h=-1,sc=-1;
+        for(char c:s.toCharArray()){
+            if(c>='a' && c<='z'){
+                continue;
+            }
+            int d=c-'0';
+            if(d>h){
+                sc=h;
+                h=d;
+            }else if(d==h){   
+            }else if(d>sc){
+                sc=d;
             }
         }
         return sc;
