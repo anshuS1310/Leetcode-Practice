@@ -8,9 +8,8 @@ class Solution {
             int d=c-'0';
             if(d>h){
                 sc=h;
-                h=d;
-            }else if(d==h){   
-            }else if(d>sc){
+                h=d;  
+            }else if(d>sc && d<h){
                 sc=d;
             }
         }
